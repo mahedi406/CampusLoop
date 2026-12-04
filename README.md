@@ -1,5 +1,7 @@
 # CampusLoop — Turning Campus Waste into Campus Rewards
 
+**Open your browser and visit:** https://incandescent-tiramisu-cdd8e5.netlify.app/dashboard
+
 **A Student-Driven Campus Recycling & Reward Platform**
 
 CampusLoop is a campus-based waste management and recycling initiative designed to encourage students, teachers, and staff to participate in sustainable waste management through a reward-based system.
